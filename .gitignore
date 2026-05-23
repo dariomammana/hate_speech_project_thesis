@@ -1,0 +1,26 @@
+# Python envs and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Figures / generated images
+figures/
+results_*.png
+*.png
+*.jpg
+*.jpeg
+
+# Derived outputs / temporary files
+merged_labels.csv
+total_llm_labels.csv
+comparison_*.csv
+batch_id.txt
+
+# OS
+.DS_Store
